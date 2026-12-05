@@ -22,7 +22,7 @@
       "url": "https://en.wikipedia.org/wiki/Grand_Slam_(tennis)"
     }
   ],
-  "fetchedAt": "2026-06-21T18:25:47.098Z",
+  "fetchedAt": "2026-12-05T18:26:42.613Z",
   "years": {
     "from": 1968,
     "to": 2026
@@ -33,6 +33,6 @@
     "US Open",
     "Wimbledon"
   ],
-  "championCount": 233,
-  "manualAdditions": 2
+  "championCount": 235,
+  "manualAdditions": 4
 }
